@@ -14,12 +14,10 @@
 - Task : 기능의 구체적인 개발 내용
 
 <img src="https://user-images.githubusercontent.com/78924207/190873612-25f1f2dc-01c1-47f0-a2ac-88a198abfd60.png" width="130" />
-<span>　　　　</span>
 <img src="https://user-images.githubusercontent.com/78924207/190873661-fb1c0df1-9ea5-4caa-96f3-8d24f8489525.png" width="700" />
 <br/>
 
 ### Burndown Chart
-<img src="https://user-images.githubusercontent.com/78924207/190873921-ce87b861-db5c-4ab1-86d7-8d05dbb8e8cb.png" width="500" />
-<br/>
-<img src="https://user-images.githubusercontent.com/78924207/190873925-d1e7b590-2ee2-4c63-b625-8a5b2135c716.png" width="500" />
+<img src="https://user-images.githubusercontent.com/78924207/190873921-ce87b861-db5c-4ab1-86d7-8d05dbb8e8cb.png" width="400" />
+<img src="https://user-images.githubusercontent.com/78924207/190873925-d1e7b590-2ee2-4c63-b625-8a5b2135c716.png" width="400" />
 <br/>
