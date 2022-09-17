@@ -118,3 +118,6 @@ frontend
 ## 4. 프로젝트 결과
 
 🥈삼성 청년 SW 아카데미 2학기 자율 프로젝트 광주 1반 2등🥈
+
+### 사용 후기
+<img src="https://user-images.githubusercontent.com/78924207/190874050-c2fbd628-afb6-443e-b00b-ddc637fa0441.png" width="800"/>
